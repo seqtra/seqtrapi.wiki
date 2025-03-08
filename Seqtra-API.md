@@ -14,5 +14,6 @@ One way to conceptualize this challenge is to view the unstructured text reposit
 ![Hierarchical Chunking](https://drive.google.com/file/d/1T-jLwug3NAuV5ttn8pjrrIwd3RWjEtwe/view?usp=sharing)
 
 ## Benchmarks
+![Seqtraapi](https://github.com/user-attachments/assets/44bead89-371f-4e69-a00b-7751483ea54a)
 
 
