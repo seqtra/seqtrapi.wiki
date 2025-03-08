@@ -15,20 +15,4 @@ One way to conceptualize this challenge is to view the unstructured text reposit
 
 ## Benchmarks
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-bff5a4ed-7fff-8299-0577-fca64125c4c4"><div dir="ltr" style="margin-left:0pt;" align="left">
-Query type ⬇️\ mAP@k ➡️ | mAP@2 | mAP@5 | mAP@10
--- | -- | -- | --
 
-
-
-compositional | 0.202 | 0.293 | 0.357
-inference | 0.083 | 0.244 | 0.334
-Total | 0.162 | 0.289 | 0.372
-Method: Chunking by Seqtra (Ours)
-bridge_comparison | 0.699 | 0.650 | 0.763
-comparison | 0.531 | 0.662 | 0.728
-compositional | 0.714 | 0.801 | 0.836
-inference | 0.708 | 0.769 | 0.790
-Total | 0.663 | 0.720 | 0.779
-
-</div></b>
