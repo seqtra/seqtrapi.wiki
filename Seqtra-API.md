@@ -11,9 +11,11 @@ This limitation necessitates developing more sophisticated data partitioning str
 
 One way to conceptualize this challenge is to view the unstructured text repository as divisible into segments, each capable of answering particular questions. These questions naturally arrange themselves into a hierarchical structure based on their specificity level – ranging from broad, overarching inquiries at the top to highly specific questions at lower levels. This hierarchical organization creates a framework where general questions branch downward into increasingly detailed and specialized sub-questions.
 
-![Hierarchical Chunking](https://drive.google.com/file/d/1T-jLwug3NAuV5ttn8pjrrIwd3RWjEtwe/view?usp=sharing)
+![Seqtra Hierarchical Chunking](https://github.com/user-attachments/assets/8ffed4ba-19c5-4b5b-8361-b58127000248)
 
 ## Benchmarks
-![Seqtraapi](https://github.com/user-attachments/assets/44bead89-371f-4e69-a00b-7751483ea54a)
+
+<img width="602" alt="Screenshot 2025-03-08 at 14 10 32" src="https://github.com/user-attachments/assets/4c294b71-4e6b-4570-90b4-5a9b99091ac5" />
+
 
 
